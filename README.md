@@ -1,6 +1,14 @@
-# Charan Singaraju
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-3d-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-3d-light.svg">
+  <img alt="Charan Singaraju — Full-Stack and Serverless Automation Engineer" src="./assets/hero-3d-light.svg" width="100%">
+</picture>
+
+<br>
 
 Building full-stack web apps (Java 21, Spring Boot, React, TypeScript) and serverless Python automation pipelines on Cloudflare Workers and GitHub Actions.
+
+[LinkedIn](https://www.linkedin.com/in/charan-singaraju/) · [SmartRoute (live)](https://smart-route-jet.vercel.app) · [FinPath (live)](https://frontend-ican8.vercel.app) · [Control Room (live)](https://sticknation-bot.sticknation.workers.dev) · [Email](mailto:charansingaraju1@gmail.com)
 
 **What I've built**
 
@@ -17,4 +25,4 @@ Java 21 · Spring Boot · Spring Security · JWT · Hibernate · Flyway · React
 
 **Contact**
 
-charansingaraju1@gmail.com
+[LinkedIn](https://www.linkedin.com/in/charan-singaraju/) · [charansingaraju1@gmail.com](mailto:charansingaraju1@gmail.com)
