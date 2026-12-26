@@ -36,80 +36,14 @@
   <img alt="Shipped Systems and Proof" src="./assets/section-projects-dark.svg" width="100%">
 </picture>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Charansingaraju1/SmartRoute">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/smartroute-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/smartroute-light.svg">
-          <img alt="SmartRoute — University transit, bus pass & fleet platform" src="./assets/cards/smartroute-dark.svg" width="100%">
-        </picture>
-      </a>
-      <br>
-      <sub><a href="https://smart-route-jet.vercel.app"><b>Open live app ↗</b></a> · <a href="https://github.com/Charansingaraju1/SmartRoute">Repository</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Charansingaraju1/FinPath">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/finpath-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/finpath-light.svg">
-          <img alt="FinPath — Personal finance & opportunity planner" src="./assets/cards/finpath-dark.svg" width="100%">
-        </picture>
-      </a>
-      <br>
-      <sub><a href="https://frontend-ican8.vercel.app"><b>Open live app ↗</b></a> · <a href="https://github.com/Charansingaraju1/FinPath">Repository</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Charansingaraju1/stickman-automation">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stickman-automation-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/stickman-automation-light.svg">
-          <img alt="stickman-automation — Cloud Shorts rendering & publishing studio" src="./assets/cards/stickman-automation-dark.svg" width="100%">
-        </picture>
-      </a>
-      <br>
-      <sub><a href="https://sticknation-bot.sticknation.workers.dev"><b>Open control room ↗</b></a> · <a href="https://github.com/Charansingaraju1/stickman-automation">Repository</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Charansingaraju1/FeedbackFlow">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/feedbackflow-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/feedbackflow-light.svg">
-          <img alt="FeedbackFlow — Student course & faculty feedback platform" src="./assets/cards/feedbackflow-dark.svg" width="100%">
-        </picture>
-      </a>
-      <br>
-      <sub><a href="https://github.com/Charansingaraju1/FeedbackFlow">View repository ↗</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Charansingaraju1/cooking-clip-us">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cooking-clip-us-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/cooking-clip-us-light.svg">
-          <img alt="cooking-clip-us — Automated original YouTube Shorts engine" src="./assets/cards/cooking-clip-us-dark.svg" width="100%">
-        </picture>
-      </a>
-      <br>
-      <sub><a href="https://github.com/Charansingaraju1/cooking-clip-us">View repository ↗</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Charansingaraju1/Shopez">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/shopez-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/shopez-light.svg">
-          <img alt="Shopez — MERN stock portfolio manager" src="./assets/cards/shopez-dark.svg" width="100%">
-        </picture>
-      </a>
-      <br>
-      <sub><a href="https://github.com/Charansingaraju1/Shopez">View repository ↗</a></sub>
-    </td>
-  </tr>
-</table>
+| Project | What It Is | Verified Stack | Status |
+| :--- | :--- | :--- | :---: |
+| **[SmartRoute](https://github.com/Charansingaraju1/SmartRoute)** | University transit, bus pass & fleet management platform (JWT + RBAC for Student, Faculty, Admin, Leaflet route maps) | `Java 21` `Spring Boot 4.1.1` `MySQL 8.4` `Flyway V1–V6` `React 18` `TypeScript` `Docker` | [![Live App](https://img.shields.io/badge/LIVE-APP-10B981?style=flat-square&logo=vercel&logoColor=white)](https://smart-route-jet.vercel.app) |
+| **[FinPath](https://github.com/Charansingaraju1/FinPath)** | Personal finance & opportunity planning app with user-isolated data (14 JPA entities, 6 backend test classes) | `Java 21` `Spring Boot 3.3.4` `Spring Security` `JJWT 0.12.6` `Flyway` `React 19` `Tailwind 4` `Recharts` | [![Live App](https://img.shields.io/badge/LIVE-APP-0EA5E9?style=flat-square&logo=vercel&logoColor=white)](https://frontend-ican8.vercel.app) |
+| **[stickman-automation](https://github.com/Charansingaraju1/stickman-automation)** | Cloud Shorts rendering & publishing studio (8 GitHub Actions workflows + `test_studio_engine.py`) | `Python` `TypeScript` `Remotion 4` `FFmpeg` `Edge-TTS` `Cloudflare Workers` `GitHub Actions` | [![Control Room](https://img.shields.io/badge/LIVE-WORKER-F59E0B?style=flat-square&logo=cloudflare&logoColor=white)](https://sticknation-bot.sticknation.workers.dev) |
+| **[FeedbackFlow](https://github.com/Charansingaraju1/FeedbackFlow)** | Structured student course & faculty feedback platform built for Anurag University | `Java 21` `Spring Boot 3.3.4` `Spring Data JPA` `Jakarta Validation` `MySQL` `React 18` `Docker Compose` | [![Source](https://img.shields.io/badge/CODE-SOURCE-6366F1?style=flat-square&logo=github&logoColor=white)](https://github.com/Charansingaraju1/FeedbackFlow) |
+| **[cooking-clip-us](https://github.com/Charansingaraju1/cooking-clip-us)** | Automated original YouTube Shorts engine (daily `19:00` & `23:00 UTC` crons, kinetic captions, OAuth upload) | `Python` `Edge-TTS` `Pillow` `YouTube Data API v3` `Cloudflare Workers` `GitHub Actions` | [![Source](https://img.shields.io/badge/CODE-SOURCE-E11D48?style=flat-square&logo=github&logoColor=white)](https://github.com/Charansingaraju1/cooking-clip-us) |
+| **[Shopez](https://github.com/Charansingaraju1/Shopez)** | Stock portfolio management app for Indian & US equities (auth, buy/sell, portfolio tracking) | `React 19` `Vite 8` `Node.js` `Express 5` `MongoDB` `Mongoose 9` `JWT` | [![Source](https://img.shields.io/badge/CODE-SOURCE-0D9488?style=flat-square&logo=github&logoColor=white)](https://github.com/Charansingaraju1/Shopez) |
 
 <br>
 
