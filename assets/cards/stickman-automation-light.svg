@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="178" viewBox="0 0 560 178" role="img" aria-label="stickman-automation">
+  <defs>
+    <linearGradient id="cbg-stickman-automation-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FA"/>
+    </linearGradient>
+    <clipPath id="clip-stickman-automation-light">
+      <rect x="0.75" y="0.75" width="558.5" height="176.5" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-stickman-automation-light)">
+    <rect x="0" y="0" width="560" height="178" fill="url(#cbg-stickman-automation-light)"/>
+    <rect x="1" y="1" width="558" height="3" rx="1.5" fill="#0969DA" opacity="0.9"/>
+  </g>
+  <rect x="0.75" y="0.75" width="558.5" height="176.5" rx="10" fill="none" stroke="#D0D7DE" stroke-width="1.3"/>
+  <circle cx="29" cy="26.5" r="3.5" fill="#0969DA"/>
+  <text x="39" y="30.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.1" fill="#0969DA">LIVE</text>
+  <text x="92" y="30.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="500" letter-spacing="0.9" fill="#656D76">&#183;  AUTOMATION · SERVERLESS</text>
+  <g transform="translate(486,22)">
+    <polygon points="25,28 45,38 25,47 5,38" fill="#EDF2F7" stroke="#C8D1DA" stroke-width="1.1"/>
+    <polygon points="25,18 45,28 25,37 5,28" fill="#EDF2F7" stroke="#C8D1DA" stroke-width="1.2"/>
+    <polygon points="25,7 45,17 25,26 5,17" fill="#EDF2F7" stroke="#0969DA" stroke-width="1.5"/>
+  </g>
+  <text x="24" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.4" fill="#1F2328">stickman-automation</text>
+  <text x="24" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.8" fill="#424A53">Cloud Shorts rendering &amp; publishing studio powered by</text>
+  <text x="24" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.8" fill="#424A53">8 GitHub Actions workflows and unit tests.</text>
+  <line x1="24" y1="136" x2="536" y2="136" stroke="#E1E6EC" stroke-width="1"/>
+  <text x="24" y="158" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" fill="#656D76">Python · TypeScript · Remotion 4 · FFmpeg · Cloudflare Workers</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="178" viewBox="0 0 560 178" role="img" aria-label="FinPath">
+  <defs>
+    <linearGradient id="cbg-finpath-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FA"/>
+    </linearGradient>
+    <clipPath id="clip-finpath-light">
+      <rect x="0.75" y="0.75" width="558.5" height="176.5" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-finpath-light)">
+    <rect x="0" y="0" width="560" height="178" fill="url(#cbg-finpath-light)"/>
+    <rect x="1" y="1" width="558" height="3" rx="1.5" fill="#0969DA" opacity="0.9"/>
+  </g>
+  <rect x="0.75" y="0.75" width="558.5" height="176.5" rx="10" fill="none" stroke="#D0D7DE" stroke-width="1.3"/>
+  <circle cx="29" cy="26.5" r="3.5" fill="#0969DA"/>
+  <text x="39" y="30.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.1" fill="#0969DA">LIVE</text>
+  <text x="92" y="30.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="500" letter-spacing="0.9" fill="#656D76">&#183;  FINANCE · FULL-STACK</text>
+  <g transform="translate(486,22)">
+    <polygon points="25,44 46,33 25,22 4,33" fill="#EDF2F7" stroke="#C8D1DA" stroke-width="1"/>
+    <polyline points="8,32 19,23 29,26 42,10" fill="none" stroke="#0969DA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="42" cy="10" r="3" fill="#0969DA"/>
+    <circle cx="19" cy="23" r="2.2" fill="#EDF2F7" stroke="#0969DA" stroke-width="1.4"/>
+  </g>
+  <text x="24" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.4" fill="#1F2328">FinPath</text>
+  <text x="24" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.8" fill="#424A53">Personal finance &amp; opportunity planner with user-isolated</text>
+  <text x="24" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.8" fill="#424A53">JWT data, 14 JPA entities and 6 backend test classes.</text>
+  <line x1="24" y1="136" x2="536" y2="136" stroke="#E1E6EC" stroke-width="1"/>
+  <text x="24" y="158" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" fill="#656D76">Java 21 · Spring Boot 3.3 · React 19 · Tailwind 4 · Recharts</text>
+</svg>

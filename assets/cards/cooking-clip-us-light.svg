@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="178" viewBox="0 0 560 178" role="img" aria-label="cooking-clip-us">
+  <defs>
+    <linearGradient id="cbg-cooking-clip-us-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FA"/>
+    </linearGradient>
+    <clipPath id="clip-cooking-clip-us-light">
+      <rect x="0.75" y="0.75" width="558.5" height="176.5" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-cooking-clip-us-light)">
+    <rect x="0" y="0" width="560" height="178" fill="url(#cbg-cooking-clip-us-light)"/>
+    <rect x="1" y="1" width="558" height="2" rx="1" fill="#D0D7DE" opacity="0.7"/>
+  </g>
+  <rect x="0.75" y="0.75" width="558.5" height="176.5" rx="10" fill="none" stroke="#D0D7DE" stroke-width="1.3"/>
+  <circle cx="29" cy="26.5" r="3.2" fill="none" stroke="#656D76" stroke-width="1.3"/>
+  <text x="39" y="30.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.1" fill="#656D76">SOURCE</text>
+  <text x="104" y="30.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="500" letter-spacing="0.9" fill="#656D76">&#183;  MEDIA · SERVERLESS</text>
+  <g transform="translate(486,22)">
+    <circle cx="25" cy="25" r="18" fill="#EDF2F7" stroke="#C8D1DA" stroke-width="1.2"/>
+    <path d="M25,7 A18,18 0 0,1 43,25" fill="none" stroke="#0969DA" stroke-width="1.8" stroke-linecap="round"/>
+    <polyline points="25,14 25,25 33,29" fill="none" stroke="#0969DA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="25" cy="25" r="2.2" fill="#0969DA"/>
+  </g>
+  <text x="24" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.4" fill="#1F2328">cooking-clip-us</text>
+  <text x="24" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.8" fill="#424A53">Automated original YouTube Shorts engine with daily</text>
+  <text x="24" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.8" fill="#424A53">19:00 &amp; 23:00 UTC crons, kinetic captions &amp; OAuth upload.</text>
+  <line x1="24" y1="136" x2="536" y2="136" stroke="#E1E6EC" stroke-width="1"/>
+  <text x="24" y="158" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" fill="#656D76">Python · Edge-TTS · Pillow · YouTube API v3 · CF Workers</text>
+</svg>
