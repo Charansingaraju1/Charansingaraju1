@@ -75,7 +75,7 @@
 
     <rect x="356" y="0" width="174" height="34" rx="17" fill="#022C22" stroke="#047857" stroke-width="1.2"/>
     <circle cx="375" cy="17" r="4" fill="#34D399"/>
-    <text x="388" y="21.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="12.5" font-weight="600" fill="#6EE7B7">6 Original Repos</text>
+    <text x="388" y="21.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="12.5" font-weight="600" fill="#6EE7B7">5 Original Repos</text>
   </g>
 
   <!-- Right 3D Isometric Stage -->
